@@ -1,0 +1,26 @@
+I've enabled the YUI Rich Text Editor for content editing.
+
+Code has been added to the application helper with the methods to be called in any view.
+
+The three helpers are
+* yui_headers
+* yui_headers_debug
+* yui_headers_raw
+
+These return the respective javascript headers for YUI (according to debug level) .  This function returns the headers to :head
+
+ <%= yield :head %>   in the application layout handles this return.
+
+At the end of all of the yui_headers,  the helper yui_rte is called.
+
+This executes the script that renders the rich text editor.  
+
+yui_rte might need to be changed if more than one configuration of the rte is needed.
+
+Any view that needs the rich text editor needs the following line at the top
+<%= yui_headers  %>
+In the controller for that  view, you need to add :
+    @body = "yui-skin-sam"
+This adds a class for the body that tells the YUI to bring it on.
+
+Right now this works with one view.  I need to pass the intended form id in as a variable to make it work globally.
