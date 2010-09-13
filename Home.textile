@@ -2,9 +2,8 @@
 
 [[Screencasts]]
 
-[[Bugs]]
+"Issues":http://github.com/austintimeexchange/oscurrency/issues
 
-[[Feature Requests]]
 
 h1.  Insoshi Information
 
