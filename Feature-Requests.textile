@@ -1,4 +1,4 @@
 h1. Other Features
 
-#for a new request, send notifications to providers in the service category
-#oauth interface for access from client applciations
+* for a new request, send notifications to providers in the service category
+* oauth interface for access from client applications
