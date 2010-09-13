@@ -13,7 +13,7 @@ Returns information about the person including name, description, account balanc
 
 h3. Category
 
-Returns information about the category including the name and the people (and their icons) who associate themselves with the skill category.
+Returns information about the category including the name and the people (and their icons and whether they have elected to receive notifications for requests) who associate themselves with the skill category.
 
 <b>URL: </b> http://demo.opensourcecurrency.org/categories/%{color:red}category_id%
 
