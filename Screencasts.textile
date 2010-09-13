@@ -6,6 +6,8 @@
 
 <b>Screencasts that show OpenTransact:</b>
 
+"Simple Web Payments with OpenID and OpenTransact":http://www.youtube.com/watch?v=W2szB-qyWeA
+
 "CapCard: OpenTransact with OAuth 10/5/09":http://blip.tv/file/2682484
 
 "OpenTransact with OsCurrency 7/27/09":http://www.youtube.com/watch?v=uiakCvGXMZQ
