@@ -2,7 +2,7 @@ h1. Web Service API
 
 h3. Person
 
-Returns information about the person including name, description, groups, accounts, created_at, identity_url, icon.  Each account in the array will return a group_id.  All but one account group_id can be matched with an id of a group in the groups array.  One account group_id will be null and this represents the default system account for the person.
+Returns information about the person including name, description, groups, accounts, created_at, identity_url, icon.  You can specify your own information with person_id 0.  Each account in the array will return a group_id.  All but one account group_id can be matched with an id of a group in the groups array.  One account group_id will be null and this represents the default system account for the person.
 
 
 <b>URL:</b> http://demo.opensourcecurrency.org/people/%{color:red}person_id%
@@ -10,6 +10,20 @@ Returns information about the person including name, description, groups, accoun
 <b>Formats:</b> xml, json
 
 <b>Method:</b> GET
+
+h3. Account
+
+Returns information about a person's account
+
+<b>URL:</b> http://demo.opensoucecurrency.org/people/%{color:red}person_id%/accounts
+
+<b>Formats:</b> xml, json
+
+<b>Method:</b> GET
+
+<b>Parent Resource:</b>
+
+* person_id. Required.  The numerical id of the person you are trying to retrieve.
 
 h3. Category
 
