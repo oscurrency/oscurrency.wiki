@@ -12,7 +12,7 @@ Returns information about the person including name, description, groups, accoun
 
 h3. Account
 
-Returns information about a person's account
+Returns information about a person's accounts
 
 <b>URL:</b> http://demo.opensoucecurrency.org/people/%{color:red}person_id%/accounts
 
