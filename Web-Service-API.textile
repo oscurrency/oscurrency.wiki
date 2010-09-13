@@ -2,7 +2,7 @@ h1. Web Service API
 
 h3. Person
 
-Returns information about the person including name, description, account balances, created_at, identity_url
+Returns information about the person including name, description, account balances, created_at, identity_url.  Although an array of accounts are returned, currently it is safe to assume that the array will contain exactly one account.
 
 
 <b>URL:</b> http://demo.opensourcecurrency.org/people/%{color:red}person_id%
