@@ -1,3 +1,17 @@
+h1.  Bugs
+
+* Sorting of Categories on main page
+
+h1. Features - High Priority
+
+* Online Application
+* Direct Exchanges
+
+h1. Other Features
+
+
+h1.  Insoshi Information
+
 This is a forked repository. Have a look at
         "insoshi's insoshi wiki":/insoshi/insoshi/wikis
         for more information on the project this code is derived from.
