@@ -1,5 +1,7 @@
 <b>Screencasts that show Heroku:</b>
 
+"Easy Heroku Install and Cheepnis":http://blip.tv/file/3566217
+
 "OsCurrency Heroku Deployment":http://blip.tv/file/3135882
 
 <b>Screencasts that show OpenTransact:</b>
