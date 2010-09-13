@@ -1,4 +1,45 @@
 h1. Web Service API
 
-* Person
-* Exchange
+h3. Person
+
+Returns information about the person including name, description, created_at, identity_url
+
+
+<b>URL:</b> http://demo.opensourcecurrency.org/people/%{color:red}person_id%
+
+<b>Formats:</b> xml, json
+
+<b>Method:</b> GET
+
+<b>Parameters:</b>
+
+* person_id. Required.  The numerical id of the person you are trying to retrieve.
+
+
+h3. Exchange
+
+Return the person's earned credits sorted by most recent.  Fields in each record include amount, customer_id, created_at, req_id.  A new exchange (payment) can be created with a POST and the amount must be specified in the body.
+
+<b>URL:</b> http://demo.opensoucecurrency.org/people/%{color:red}person_id%/exchanges
+
+<b>Formats:</b> xml, json
+
+<b>Method:</b> GET, POST
+
+<b>Parameters:</b>
+
+* person_id. Required.  The numerical id of the person you are trying to retrieve (or the person you are paying if this is a POST)
+
+h3. Req
+
+Returns information about the request including name, description, due_date, estimated_hours, person_id, active (boolean), created_at
+
+<b>URL:</b> http://demo.opensoucecurrency.org/reqs/%{color:red}req_id%
+
+<b>Formats:</b> xml, json
+
+<b>Method:</b> GET
+
+<b>Parameters:</b>
+
+* req_id. Required.  The numerical id of the request you are trying to retrieve.
