@@ -11,14 +11,10 @@ Returns information about the person including name, description, created_at, id
 
 <b>Method:</b> GET
 
-<b>Parameters:</b>
-
-* person_id. Required.  The numerical id of the person you are trying to retrieve.
-
 
 h3. Exchange
 
-Return the person's earned credits sorted by most recent.  Fields in each record include amount, customer_id, created_at, req_id.  A new exchange (payment) can be created with a POST and the amount must be specified in the body.
+Return the person's earned credits sorted by most recent.  Fields in each record include amount, customer_id, created_at, req_id.  A new exchange (payment) can be created with a POST and the amount must be specified in the body.  Optionally, to describe the nature of the exchange, a request object may be posted with the exchange object.  See examples.
 
 <b>URL:</b> http://demo.opensoucecurrency.org/people/%{color:red}person_id%/exchanges
 
@@ -26,9 +22,24 @@ Return the person's earned credits sorted by most recent.  Fields in each record
 
 <b>Method:</b> GET, POST
 
-<b>Parameters:</b>
+<b>Parent Resource:</b>
 
 * person_id. Required.  The numerical id of the person you are trying to retrieve (or the person you are paying if this is a POST)
+
+<b> GET Examples:</b>
+
+* Get a person's earned exchanges: http://demo.opensoucecurrency.org/people/%{color:red}person_id%/exchanges
+* Get an exchange: http://demo.opensoucecurrency.org/people/%{color:red}person_id%/exchanges/%{color:red}exchange_id%
+
+<b>POST Parameters:</b>
+
+* amount. Required. Decimal amount of payment.  Up to two places after the decimal accepted
+
+<b>JSON Examples:</b>
+
+* Make a payment: <pre><code>'{"exchange":{"amount":"33"},"req":{"name":"guitar lessons"}}'</code></pre>
+
+* Make a payment. no details: <pre><code>'{"exchange":{"amount":"33"}}'</code></pre>
 
 h3. Req
 
@@ -40,6 +51,9 @@ Returns information about the request including name, description, due_date, est
 
 <b>Method:</b> GET, POST
 
-<b>Parameters:</b>
+<b>POST Parameters:</b>
 
-* req_id. Required.  The numerical id of the request you are trying to retrieve.
+* name
+* description
+* due_date
+* estimated_hours
