@@ -2,7 +2,7 @@ h1. Web Service API
 
 h3. Person
 
-Returns information about the person including name, description, account balances, created_at, identity_url.  Although an array of accounts are returned, currently it is safe to assume that the array will contain exactly one account.
+Returns information about the person including name, description, account balances, created_at, identity_url, icon.  Although an array of accounts are returned, currently it is safe to assume that the array will contain exactly one account.
 
 
 <b>URL:</b> http://demo.opensourcecurrency.org/people/%{color:red}person_id%
@@ -11,6 +11,15 @@ Returns information about the person including name, description, account balanc
 
 <b>Method:</b> GET
 
+h3. Category
+
+Returns information about the category including the name and the people (and their icons) who associate themselves with the skill category.
+
+<b>URL: </b> http://demo.opensourcecurrency.org/category/%{color:red}category_id%
+
+<b>Formats:</b> xml, json
+
+<b>Method:</b> GET
 
 h3. Exchange
 
