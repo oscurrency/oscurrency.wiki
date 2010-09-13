@@ -2,7 +2,7 @@ h1. Web Service API
 
 h3. Person
 
-Returns information about the person including name, description, groups, accounts, created_at, identity_url, icon.  Each account in the array will return a group_id.  All but one account group_id can be matched with an id of a group in the groups array.  One account group_id will be null and this represents the default system account.
+Returns information about the person including name, description, groups, accounts, created_at, identity_url, icon.  Each account in the array will return a group_id.  All but one account group_id can be matched with an id of a group in the groups array.  One account group_id will be null and this represents the default system account for the person.
 
 
 <b>URL:</b> http://demo.opensourcecurrency.org/people/%{color:red}person_id%
