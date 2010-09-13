@@ -1,1 +1,3 @@
 h1.  Bugs
+
+* Sorting of Categories on main page
