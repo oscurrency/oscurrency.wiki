@@ -1,5 +1,9 @@
 [[Bugs]]
 
+[[Features - High]]
+
+[[Feature Requests]]
+
 h1.  Insoshi Information
 
 This is a forked repository. Have a look at
