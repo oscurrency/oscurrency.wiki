@@ -6,7 +6,7 @@
 
 "OAuth and QR Code 1/24/09":http://blip.tv/file/1700143
 
-"Creating Group Currencies remotely from blogging software": http://www.youtube.com/watch?v=cUeTYJNvGoM
+"Creating Group Currencies remotely from blogging software 6/2/09":http://www.youtube.com/watch?v=cUeTYJNvGoM
 
 <b>Screencasts that show OSCurrency using Twitter API:</b>
 
