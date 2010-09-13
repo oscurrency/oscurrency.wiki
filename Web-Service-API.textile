@@ -15,7 +15,7 @@ h3. Category
 
 Returns information about the category including the name and the people (and their icons) who associate themselves with the skill category.
 
-<b>URL: </b> http://demo.opensourcecurrency.org/category/%{color:red}category_id%
+<b>URL: </b> http://demo.opensourcecurrency.org/categories/%{color:red}category_id%
 
 <b>Formats:</b> xml, json
 
