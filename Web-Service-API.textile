@@ -38,7 +38,7 @@ Returns information about the request including name, description, due_date, est
 
 <b>Formats:</b> xml, json
 
-<b>Method:</b> GET
+<b>Method:</b> GET, POST
 
 <b>Parameters:</b>
 
