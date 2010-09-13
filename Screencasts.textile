@@ -1,3 +1,7 @@
+<b>Screencasts that show Heroku:</b>
+
+"OsCurrency Heroku Deployment":http://blip.tv/file/3135882
+
 <b>Screencasts that show OpenTransact:</b>
 
 "CapCard: OpenTransact with OAuth 10/5/09":http://blip.tv/file/2682484
