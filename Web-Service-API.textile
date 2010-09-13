@@ -57,3 +57,30 @@ Returns information about the request including name, description, due_date, est
 * description
 * due_date
 * estimated_hours
+
+h2. New Protocol Ideas
+
+h3. Transaction
+
+Accepts a list of transactions, an OAuth secret for the service, and an OAuth authentication token for the user. It attempts to perform the transactions and returns the results.
+
+<b>URL:</b> http://demo.opensoucecurrency.org/transaction
+
+<b>Formats:</b> json
+
+<b>Method:</b> POST
+
+<b>POST Parameters:</b>
+
+* service_secret - The OAuth secret obtained when the service was registered.
+* user_token - An OAuth token to be used in authenticating the user
+* transactions - A list of transactions
+
+Transaction types:
+
+Withdraw [amount] - Transfer [amount] from user account to service account
+  Returns success status, new balance
+Deposit [amount] - Transfer [amount] from service account to user account
+  Returns success status, new balance
+CheckBalance - Obtain the user's current balance
+  Returns success status, current balance
