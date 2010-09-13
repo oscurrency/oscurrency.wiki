@@ -8,5 +8,5 @@
 h1.  Insoshi Information
 
 This is a forked repository. Have a look at
-        "insoshi's insoshi wiki":/insoshi/insoshi/wikis
+        "insoshi's insoshi wiki":/insoshi/insoshi
         for more information on the project this code is derived from.
