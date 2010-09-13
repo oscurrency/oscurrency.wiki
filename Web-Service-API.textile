@@ -2,7 +2,7 @@ h1. Web Service API
 
 h3. Person
 
-Returns information about the person including name, description, balance, created_at, identity_url
+Returns information about the person including name, description, account balances, created_at, identity_url
 
 
 <b>URL:</b> http://demo.opensourcecurrency.org/people/%{color:red}person_id%
