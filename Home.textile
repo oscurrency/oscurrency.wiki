@@ -1,14 +1,4 @@
-h1.  Bugs
-
-* Sorting of Categories on main page
-
-h1. Features - High Priority
-
-* Online Application
-* Direct Exchanges
-
-h1. Other Features
-
+[[Bugs]]
 
 h1.  Insoshi Information
 
