@@ -9,7 +9,8 @@ The three helpers are
 
 These return the respective javascript headers for YUI (according to debug level) .  This function returns the headers to :head
 
- <%= yield :head %>   in the application layout handles this return.
+ <%= yield :head %>   
+in the application layout handles this return.
 
 At the end of all of the yui_headers,  the helper yui_rte is called.
 
@@ -18,9 +19,10 @@ This executes the script that renders the rich text editor.
 yui_rte might need to be changed if more than one configuration of the rte is needed.
 
 Any view that needs the rich text editor needs the following line at the top
-<%= yui_headers  %>
+<%= yui_headers('text_area')  %>
+
+text_area is the #id of the text area the rte should be rendered in
+
 In the controller for that  view, you need to add :
     @body = "yui-skin-sam"
 This adds a class for the body that tells the YUI to bring it on.
-
-Right now this works with one view.  I need to pass the intended form id in as a variable to make it work globally.
