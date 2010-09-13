@@ -4,8 +4,6 @@
 
 [[Bugs]]
 
-[[Features - High]]
-
 [[Feature Requests]]
 
 h1.  Insoshi Information
