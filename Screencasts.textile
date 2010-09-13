@@ -1,3 +1,11 @@
+<b>Screencasts that show OpenTransact:</b>
+
+"CapCard: OpenTransact with Oauth 10/5/09":http://blip.tv/file/2682484
+
+"OpenTransact with OsCurrency 7/27/09":http://www.youtube.com/watch?v=uiakCvGXMZQ
+
+"OpenTransact Demo 7/24/09":http://www.youtube.com/watch?v=VvlPTPUhHGU
+
 <b>Screencasts that show use of the OSCurrency API:</b>
 
 "Basic API Use w/Ruby (on Nokia n800) 1/1/09":http://blip.tv/file/1629143
@@ -7,6 +15,8 @@
 "OAuth and QR Code 1/24/09":http://blip.tv/file/1700143
 
 "Creating Group Currencies remotely from blogging software 6/2/09":http://www.youtube.com/watch?v=cUeTYJNvGoM
+
+"Payment Dropbox with OAuthActiveResource 6/29/09":http://www.youtube.com/watch?v=2r-1MiN3lY4
 
 <b>Screencasts that show OSCurrency using Twitter API:</b>
 
