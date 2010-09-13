@@ -37,9 +37,9 @@ Return the person's earned credits sorted by most recent.  Fields in each record
 
 <b>JSON Examples:</b>
 
-* Make a payment: <pre><code>'{"exchange":{"amount":"33"},"req":{"name":"guitar lessons"}}'</code></pre>
+* Make a payment: <pre><code>{"exchange":{"amount":"33"},"req":{"name":"guitar lessons"}}</code></pre>
 
-* Make a payment. no details: <pre><code>'{"exchange":{"amount":"33"}}'</code></pre>
+* Make a payment. no details: <pre><code>{"exchange":{"amount":"33"}}</code></pre>
 
 h3. Req
 
