@@ -4,6 +4,8 @@
 
 "Issues":http://github.com/austintimeexchange/oscurrency/issues
 
+"Instructions for migrating existing install to use groupy branch (major UI improvement)":http://gist.github.com/621333
+
 
 h1.  Insoshi Information
 
