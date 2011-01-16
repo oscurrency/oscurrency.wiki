@@ -6,7 +6,7 @@ Returns information about the person including name, description, groups, accoun
 
 (as of 1/15/2011 but this behavior will no longer be the case when groupy is merged into master branch) In the master branch, all but one account group_id can be matched with an id of a group in the groups array.  One account group_id will be null and this represents the default system account for the person. 
 
-<b>URL:</b> http://demo.opensourcecurrency.org/people/%{color:red}person_id%
+<b>URL:</b> http://demo.opensourcecurrency.org/people/*person_id*
 
 <b>Formats:</b> xml, json
 
@@ -16,7 +16,7 @@ h3. Account
 
 Returns information about a person's accounts
 
-<b>URL:</b> http://demo.opensoucecurrency.org/people/%{color:red}person_id%/accounts
+<b>URL:</b> http://demo.opensoucecurrency.org/people/*person_id*/accounts
 
 <b>Formats:</b> xml, json
 
@@ -30,7 +30,7 @@ h3. Category
 
 Returns information about the category including the name and the people (and their icons and whether they have elected to receive notifications for requests and whether they are deactivated) who associate themselves with the skill category.
 
-<b>URL: </b> http://demo.opensourcecurrency.org/categories/%{color:red}category_id%
+<b>URL: </b> http://demo.opensourcecurrency.org/categories/*category_id*
 
 <b>Formats:</b> xml, json
 
@@ -40,7 +40,7 @@ h3. Exchange
 
 Return the person's earned credits sorted by most recent.  Fields in each record include amount, customer_id, created_at, req_id.  A new exchange (payment) can be created with a POST and the amount must be specified in the body.  Optionally, to describe the nature of the exchange, a request object may be posted with the exchange object.  See examples.
 
-<b>URL:</b> http://demo.opensoucecurrency.org/people/%{color:red}person_id%/exchanges
+<b>URL:</b> http://demo.opensoucecurrency.org/people/*person_id*/exchanges
 
 <b>Formats:</b> xml, json
 
@@ -52,8 +52,8 @@ Return the person's earned credits sorted by most recent.  Fields in each record
 
 <b> GET Examples:</b>
 
-* Get a person's earned exchanges: http://demo.opensoucecurrency.org/people/%{color:red}person_id%/exchanges
-* Get an exchange: http://demo.opensoucecurrency.org/people/%{color:red}person_id%/exchanges/%{color:red}exchange_id%
+* Get a person's earned exchanges: http://demo.opensoucecurrency.org/people/*person_id*/exchanges
+* Get an exchange: http://demo.opensoucecurrency.org/people/*person_id*/exchanges/*exchange_id*
 
 <b>POST Parameters:</b>
 
@@ -71,7 +71,7 @@ h3. Req
 
 Returns information about the request including name, description, due_date, estimated_hours, person_id, active (boolean), created_at
 
-<b>URL:</b> http://demo.opensoucecurrency.org/reqs/%{color:red}req_id%
+<b>URL:</b> http://demo.opensoucecurrency.org/reqs/*req_id*
 
 <b>Formats:</b> xml, json
 
