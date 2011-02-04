@@ -4,6 +4,8 @@
 
 "Issues":http://github.com/austintimeexchange/oscurrency/issues
 
+"A Very Important Note about the LICENSE":https://groups.google.com/forum/#!topic/opensourcecurrency/lvzRtLVwbXk
+
 "Instructions for migrating existing install to use groupy branch (major UI improvement)":http://gist.github.com/621333
 
 
