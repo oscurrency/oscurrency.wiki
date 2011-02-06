@@ -1,4 +1,4 @@
-[[I installed oscurrency on heroku. Now what?]]
+[[I installed oscurrency on heroku.  Now what?]]
 
 [[Web Service API]]
 
