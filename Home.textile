@@ -1,5 +1,7 @@
 [[I installed oscurrency on heroku.  Now what?]]
 
+[[Setting up development environment on Ubuntu]]
+
 [[Web Service API]]
 
 [[Screencasts]]
