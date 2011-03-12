@@ -1,4 +1,4 @@
-After a successful Heroku install, you should enable the free daily cron add-on:
+After a successful Heroku install, you should enable some addons.  First, enable the free daily cron add-on:
 
 `heroku addons:add cron:daily`
 
@@ -13,3 +13,17 @@ Click "Standard" view and try to make a forum post.  If you do not have a valid 
 `heroku addons:add dj`
  
 and try again and you should receive an email copy of your forum post!
+
+Second, enable the free memcache add-on:
+
+`heroku addons:add memcache`
+
+This will improve the response times of the web pages that use memcache.
+
+Most of the preferences in the site web admin interface are self-explanatory.  One that is not obvious:
+
+`**Google Calendar src**: http://www.google.com/calendar/embed?title=&amp;showTitle=0&amp;showTabs=0&amp;height=320&amp;wkst=1&amp;bgcolor=%23ffffff&amp;src=austintimeexchange%40gmail.com&amp;color=%23A32929&amp;ctz=America%2FChicago`
+
+It's called Google calendar because that's its original and common use, but this can be any URL of content that you want displayed on the right hand side to people who are not logged into the site.  This example shows the url format that displays a google calendar.
+
+If you run into any trouble, don't hesitate to email oscurrency@gmail.com, post a question on the [oscurrency google group](https://groups.google.com/forum/#!forum/opensourcecurrency) or in the #oscurrency irc channel on freenode.  That's usually the way content is added to this document. :)
