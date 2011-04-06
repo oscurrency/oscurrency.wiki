@@ -53,6 +53,7 @@ sudo apt-get install postgresql-client libpq5 libpq-dev
 gem install pg
 
 sudo apt-get install imagemagick graphicsmagick
+
 sudo apt-get install libmagickcore-dev libmagickwand-dev
 
 gem install rmagick
