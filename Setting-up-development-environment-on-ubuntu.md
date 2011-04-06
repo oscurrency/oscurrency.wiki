@@ -46,12 +46,16 @@ rvm 1.8.7
 gem install rails -v2.3.11
 
 
-(9) install pg gem
+(9) install pg and rmagick gems
 
 sudo apt-get install postgresql-client libpq5 libpq-dev
 
 gem install pg
 
+sudo apt-get install imagemagick graphicsmagick
+sudo apt-get install libmagickcore-dev libmagickwand-dev
+
+gem install rmagick
 
 (10) fork project on github and then clone your fork locally
 
