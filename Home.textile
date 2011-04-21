@@ -6,7 +6,7 @@
 
 [[Screencasts]]
 
-"Issues":http://github.com/austintimeexchange/oscurrency/issues
+"Issues":http://github.com/oscurrency/oscurrency/issues
 
 "A Very Important Note about the LICENSE":https://groups.google.com/forum/#!topic/opensourcecurrency/lvzRtLVwbXk
 
