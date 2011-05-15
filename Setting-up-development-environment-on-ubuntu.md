@@ -81,7 +81,9 @@ password: [yourpassword]
 
 (13) install required gems
 
-rake gems:install
+gem install bundler
+
+bundle install
 
 
 (14) create database
