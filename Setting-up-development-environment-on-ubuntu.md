@@ -63,13 +63,9 @@ gem install rmagick
 git clone git@github.com:[yourgithubusername]/oscurrency.git
 
 
-(11) work off of groupy branch
+(11) change directory to project directory!
 
 cd oscurrency
-
-git branch groupy origin/groupy
-
-git checkout groupy
 
 
 (12) edit development database in config/database.yml
