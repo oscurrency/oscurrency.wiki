@@ -2,6 +2,8 @@
 
 [[Setting up development environment on Ubuntu]]
 
+"Setting up oscurrency on CentOS 5.6":http://www.soumplis.com/2011/07/07/oscurrency-and-thin-on-centos-5-6/
+
 [[Web Service API]]
 
 [[Screencasts]]
