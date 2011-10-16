@@ -8,11 +8,8 @@ This will give you extra help shutting down unused [background workers](http://d
 
 Next, you should log in with the default admin account (see README) and click on the "Admin View" link in the upper right.  This will take you to the Global Preferences page.  Click on the "Edit" link at the bottom.  In the "Edit" form, add your email address to the "Exception Notify Emails" field and click the "Update" button.  If your email is configured correctly, you will now receive email notifications when the code cannot recover from an exceptional condition.
 
-Click "Standard" view and try to make a forum post.  If you do not have a valid credit card on file with Heroku and/or do not have the delayed job add-on enabled, the post will fail and you should receive an exception email with the subject _posts#create (RestClient::PaymentRequired) "402 Payment Required"_ 
+Click "Standard" view and try to make a forum post.  If you do not have a valid credit card on file with Heroku, the post will fail and you should receive an exception email with the subject _posts#create (RestClient::PaymentRequired) "402 Payment Required"_ 
 
-`heroku addons:add dj`
- 
-and try again and you should receive an email copy of your forum post!
 
 Second, enable the free memcache add-on:
 
