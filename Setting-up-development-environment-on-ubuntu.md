@@ -8,7 +8,7 @@ bash < <( curl http://rvm.beginrescueend.com/install/git )
 
 (3) install rvm
 
-bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )
+bash < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer)
 
 (4) add this line to the end of ~/.bash_profile
 
