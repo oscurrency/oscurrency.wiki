@@ -18,9 +18,9 @@ bash < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-i
 
 sudo apt-get install build-essential bison openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev
 
-rvm package install openssl
+rvm pkg install openssl
 
-rvm package install readline
+rvm pkg install readline
 
 rvm install 1.8.7 --with-openssl-dir=$HOME/.rvm/usr --with-readline-dir=$rvm_path/usr
 
