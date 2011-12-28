@@ -1,3 +1,10 @@
+
+<b>Basic Feature demos:</b>
+
+"Whats new with oscurrency 2/25/11":http://blip.tv/file/4811659/
+
+"Matching Unmet Needs with Available Resources 4/10/09":http://www.youtube.com/watch?v=YuRs9W9-AE8
+
 <b>Screencasts that show Heroku:</b>
 
 "Easy Heroku Install and Cheepnis":http://blip.tv/file/3566217
@@ -5,6 +12,8 @@
 "OsCurrency Heroku Deployment":http://blip.tv/file/3135882
 
 <b>Screencasts that show OpenTransact:</b>
+
+"OpenTransact: Testing OAuth Scopes with Artifice and Cucumber 8/26/11":http://blip.tv/herestomwiththeweather/opentransact-testing-oauth-scopes-with-artifice-and-cucumber-5500703
 
 "Simple Web Payments with OpenID and OpenTransact 6/4/10":http://www.youtube.com/watch?v=W2szB-qyWeA
 
@@ -34,6 +43,3 @@
 
 "Twitter OAuth Consumer 2/18/09":http://www.youtube.com/watch?v=mtIiECRbHqs
 
-<b>More Screencasts:</b>
-
-"Matching Unmet Needs with Available Resources 4/10/09":http://www.youtube.com/watch?v=YuRs9W9-AE8
