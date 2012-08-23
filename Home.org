@@ -2,6 +2,10 @@
 This wiki contains information on the current Main Branch (Rails 31). 
 
 ** Features
+* operates with the OpenTransact protocol
+* Mutual Credit Accounting
+* Internal Messaging System
+* 
 
 ** End User Help
     
