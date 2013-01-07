@@ -14,7 +14,7 @@ The following has been tested on Ubuntu 11.10:
 
  rvm install 1.9.3
 
- git clone git://github.com/oscurrency/oscurrency.git
+ git clone git://github.com/oscurrency/oscurrency.git (this is read-only. fork for read/write)
 
  cd oscurrency/
 
