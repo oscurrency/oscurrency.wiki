@@ -1,104 +1,53 @@
-(1) install curl
+The following has been tested on Ubuntu 11.10:
 
-sudo apt-get install curl
+ sudo apt-get install curl
 
-(2) install git
+ sudo apt-get install git-core
 
-bash < <( curl http://rvm.beginrescueend.com/install/git )
+ curl -L https://get.rvm.io | bash -s stable
 
-(3) install rvm
+ source ~/.rvm/scripts/rvm
 
-bash < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer)
+ rvm requirements
 
-(4) add this line to the end of ~/.bash_profile
+ sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion pkg-config
 
-[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"  # This loads RVM into a shell session.
+ rvm install 1.9.3
 
-(5) install ruby 1.8.7 and dependencies
+ git clone git://github.com/oscurrency/oscurrency.git
 
-sudo apt-get install build-essential bison openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev
+ cd oscurrency/
 
-rvm pkg install openssl
+ rvm gemset create oscurrency
 
-rvm pkg install readline
+ rvm gemset use oscurrency
 
-rvm install 1.8.7 --with-openssl-dir=$HOME/.rvm/usr --with-readline-dir=$rvm_path/usr
+ sudo apt-get install postgresql libpq-dev 
 
+ sudo apt-get install imagemagick libmagickcore-dev libmagickwand-dev
 
-(6) install postgres
+ bundle install
 
-sudo apt-get update
+ sudo su postgres
 
-sudo apt-get install postgresql
+ createuser (your username)
 
+ exit
 
-(7) create postgres user
+ export PG_USER=(your username)
 
-sudo su postgres
+ export PG_PWD=(your password)
 
-createuser [yourusername]
+ rake db:create
 
+ rake install
 
-(8) use ruby 1.8.7
+ rake db:seed
 
-rvm use 1.8.7
+ export AMAZON_ACCESS_KEY_ID=(your id for amazon s3)
 
+ export AMAZON_SECRET_ACCESS_KEY=(your secret for amazon s3)
 
-(9) install pg and rmagick gem dependencies
+ export S3_BUCKET_NAME=(amazon s3 bucket to store image uploads)
 
-sudo apt-get install postgresql-client libpq5 libpq-dev
-
-sudo apt-get install imagemagick graphicsmagick
-
-sudo apt-get install libmagickcore-dev libmagickwand-dev
-
-(10) fork project on github and then clone your fork locally
-
-git clone git@github.com:[yourgithubusername]/oscurrency.git
-
-
-(11) change directory to project directory!
-
-cd oscurrency
-
-
-(12) edit development database in config/database.yml
-
-username: [yourusername]
-
-password: [yourpassword]
-
-
-(13) install required gems
-
-bundle install
-
-
-(14) create database
-
-rake db:create
-
-
-(15) populate database schema
-
-rake db:migrate
-
-
-(16) create first "default" group & admin/group owner
-
-rake install
-
-
-(17) set amazon s3 environment variables
-
-
-AMAZON_ACCESS_KEY_ID
-
-AMAZON_SECRET_ACCESS_KEY
-
-S3_BUCKET_NAME
-
-
-(17) start server
-
-script/server
+ rails s
