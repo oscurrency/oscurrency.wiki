@@ -1,0 +1,1 @@
+* [Google Group for users and admins](https://groups.google.com/forum/#!forum/opensourcecurrency)
