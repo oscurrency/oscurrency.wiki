@@ -6,4 +6,4 @@
 * provide an [FAQ](https://github.com/oscurrency/oscurrency/wiki/FAQ) for common issues experienced by admins and advanced users
 * Setup Guide
 * Tell you About (link) OSCurrency
-
+* ...and most importantly, the THANK YOU page. 
