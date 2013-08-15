@@ -1,4 +1,4 @@
-# Welcome to OSCurrency - an open source currency system. 
+## # Welcome to OSCurrency - an open source currency system. 
 
 **This wiki has the following functions: **
 * a place to welcome NEW contributors and get you started in our community
