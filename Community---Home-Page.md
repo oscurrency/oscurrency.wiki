@@ -10,7 +10,7 @@ Ways to Contribute:
 * Improve our Documentation [ReadMe](https://github.com/oscurrency/oscurrency)
 * Build Community
 * Join the Conversation [Google Group for users and admins](https://groups.google.com/forum/#!forum/opensourcecurrency)
-* Improve OSCurrency by sharing your ideas + issues
+* Improve OSCurrency by sharing your [ideas + issues](https://github.com/oscurrency/oscurrency/issues?labels=&milestone=&page=1&state=open)
 * Add your system to the [User List](https://github.com/oscurrency/oscurrency/wiki/Community-Users)
 
 
