@@ -1,0 +1,34 @@
+Each person participating on a system running oscurrency will have roles which determine what personal information of other people will be accessible.  Configuration settings set by either the account holder, a group admin or a system admin also determine the privacy of personal information.  The purpose of this document is to explain under what circumstances personal information is accessible and how privacy expectations are accommodated.  Where the user interface needs to be improved to allow people to make informed choices will also be identified. 
+
+== Roles ==
+
+# An account holder is a person who has an account ("You").
+# A group admin is a person authorized to administer a group and the optional currency for that group.  A group admin is also an account holder.
+# A system admin is a person authorized to administer the entire system.  A system admin is also an account holder.
+# A third party service provider provides an application programming interface (API) to allow the system access to a service.  These may include Heroku, Amazon, Google or Mailchimp for instance.
+
+== Location ==
+
+There are two types of location information that you can share: neighborhoods and addresses.
+
+=== Neighborhoods ===
+
+Neighborhoods help you find your neighbors.  A neighborhood added to your profile will be visible to other account holders.
+
+=== Addresses ===
+
+An address is used for calculating and displaying distances to help you make decisions whether to accept a request, bid or offer.  The distance displayed when viewing another person's request, bid or offer uses the distance between your first address and the other person's first address.
+
+When you are registered on the system, a first address is automatically created for you.  Your first address is initially set to private.
+
+When your address is set to private, it is only viewable by you and system administrators.  It is not viewable by group administrators.  The address is shared with a third party service provider (Google Maps) without any identifying information.
+
+When your address is set to public, it is visible to other account holders on your profile page.
+
+You can add additional addresses and set them to private or public as well.  If you are an organization, by default, additional addresses will be public.
+
+== Transactions ==
+
+By default, your transactions are visible to other account holders.
+
+A group admin can configure the group's currency to make transactions private.  A private transaction is viewable to the two counterparties of a transaction and admins.
