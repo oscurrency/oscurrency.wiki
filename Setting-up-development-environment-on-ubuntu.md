@@ -42,8 +42,6 @@ The following has been tested on Ubuntu 11.10:
 
  rake install
 
- rake db:seed
-
  export AMAZON_ACCESS_KEY_ID=(your id for amazon s3)
 
  export AMAZON_SECRET_ACCESS_KEY=(your secret for amazon s3)
