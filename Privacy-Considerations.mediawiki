@@ -32,3 +32,7 @@ You can add additional addresses and set them to private or public as well.  If 
 By default, your transactions are visible to other account holders.
 
 A group admin can configure the group's currency to make transactions private.  A private transaction is viewable to the two counterparties of a transaction and admins.
+
+== Profile Information ==
+
+With one exception, profile information is only shared with other account holders on the site.  The one exception is that the email address (and, if shared, phone number) of the chronologically first created system admin is displayed on the footer of each web page.  Also, for sharing with other account holders, account holders have privacy controls for phone number and each address.  All system admins can see all profile information through the admin interface. 
