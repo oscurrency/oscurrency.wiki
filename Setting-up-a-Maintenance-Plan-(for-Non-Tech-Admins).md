@@ -1,8 +1,6 @@
 THIS IS A DRAFT, please feel free to contribute.
 
-@herestomwiththeweather typically helps a new system get up and running for their first three months. At that point, he'll turn over the reins to you. 
-
-At the three month mark you have:
+You will need:
 * A Heroku Account (staging and production sites)
 * An Amazon Account
 
