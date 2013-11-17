@@ -6,6 +6,7 @@ Each person participating on a system running oscurrency will have roles which d
 # A group admin is a person authorized to administer a group and the optional currency for that group.  A group admin is also an account holder.
 # A system admin is a person authorized to administer the entire system.  A system admin is also an account holder.
 # A third party service provider provides an application programming interface (API) to allow the system access to a service.  These may include Heroku, Amazon, Google or Mailchimp for instance.
+# A deployer is a person who is authorized to change the system's code and access the system's database.  A deployer may outsource storage of the system's code and database to a third party service like Heroku.
 
 == Location ==
 
@@ -21,7 +22,7 @@ An address is used for calculating and displaying distances to help you make dec
 
 When you are registered on the system, a first address is automatically created for you.  Your first address is initially set to private.
 
-When your address is set to private, it is only viewable by you and system administrators.  It is not viewable by group administrators.  The address is shared with a third party service provider (Google Maps) without any identifying information.
+When your address is set to private, it is only viewable by you and system administrators and deployers.  It is not viewable by group administrators.  The address is shared with a third party service provider (Google Maps by default) for geocoding without any identifying information.
 
 When your address is set to public, it is visible to other account holders on your profile page.
 
@@ -31,8 +32,36 @@ You can add additional addresses and set them to private or public as well.  If 
 
 By default, your transactions are visible to other account holders.
 
-A group admin can configure the group's currency to make transactions private.  A private transaction is viewable to the two counterparties of a transaction and admins.
+A group admin can configure the group's currency to make transactions private.  A private transaction is viewable to the two counterparties of a transaction and admins and deployers.
 
 == Profile Information ==
 
-With one exception, profile information is only shared with other account holders on the site.  The one exception is that the email address (and, if shared, phone number) of the chronologically first created system admin is displayed on the footer of each web page.  Also, for sharing with other account holders, account holders have privacy controls for phone number and each address.  All system admins can see all profile information through the admin interface. 
+With one exception, profile information is only shared with other account holders on the site (and deployers).  The one exception is that the email address (and, if shared, phone number) of the chronologically first created system admin is displayed on the footer of each web page.  Also, for sharing with other account holders, account holders have privacy controls for phone number and each address.  All system admins can see all profile information through the admin interface.
+
+== Group Membership ==
+
+By default, memberships in a group are visible to other account holders.
+
+A group admin can configure the group to make memberships hidden from account holders on the system who are not members of the group.  In this case, when such an account holder attempts to view members of the group, the message equivalent to "You must be a member to view people" will be displayed.
+
+== Forum Topics and Posts ==
+
+By default, forum topics and posts in a group are visible to other account holders.
+
+A group admin can configure the group to make forum topics and posts hidden from account holders on the system who are not members of the group.  In this case, when such an account holder attempts to view the forum of the group, the message equivalent to "You must be a member to view forum" will be displayed.
+
+== Requests ==
+
+By default, requests in a group are visible to other account holders.
+
+A group admin can configure the group to make requests hidden from account holders on the system who are not members of the group.  In this case, when such an account holder attempts to view requests of the group, the message equivalent to "You must be a member to view requests" will be displayed.  However, if a group is not configured to have its own currency, the title of a request may be exposed to account holders on the system who are not members of the group if the request becomes associated with a currency transaction since the transaction, in this case, will be associated with the default group rather than the group where the request originated.  This is not an issue if the default group is configured to have private transactions.
+
+== Offers ==
+
+By default, offers in a group are visible to other account holders.
+
+A group admin can configure the group to make offers hidden from account holders on the system who are not members of the group.  In this case, when such an account holder attempts to view offers of the group, the message equivalent to "You must be a member to view offers" will be displayed.  However, if a group is not configured to have its own currency, the title of an offer may be exposed to account holders on the system who are not members of the group if the offer becomes associated with a currency transaction since the transaction, in this case, will be associated with the default group rather than the group where the offer originated.  This is not an issue if the default group is configured to have private transactions.
+
+== Messages ==
+
+Inbox messages are only visible to senders, recipients and deployers.
