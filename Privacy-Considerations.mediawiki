@@ -40,28 +40,28 @@ With one exception, profile information is only shared with other account holder
 
 == Group Membership ==
 
-By default, memberships in a group are visible to other account holders.
+By default, memberships in a group are visible to other account holders who are not members of the group.
 
 A group admin can configure the group to make memberships hidden from account holders on the system who are not members of the group.  In this case, when such an account holder attempts to view members of the group, the message equivalent to "You must be a member to view people" will be displayed.
 
 == Forum Topics and Posts ==
 
-By default, forum topics and posts in a group are visible to other account holders.
+By default, forum topics and posts in a group are visible to other account holders who are not members of the group.
 
 A group admin can configure the group to make forum topics and posts hidden from account holders on the system who are not members of the group.  In this case, when such an account holder attempts to view the forum of the group, the message equivalent to "You must be a member to view forum" will be displayed.
 
 == Requests ==
 
-By default, requests in a group are visible to other account holders.
+By default, requests in a group are visible to other account holders who are not members of the group.
 
 A group admin can configure the group to make requests hidden from account holders on the system who are not members of the group.  In this case, when such an account holder attempts to view requests of the group, the message equivalent to "You must be a member to view requests" will be displayed.  However, if a group is not configured to have its own currency, the title of a request may be exposed to account holders on the system who are not members of the group if the request becomes associated with a currency transaction since the transaction, in this case, will be associated with the default group rather than the group where the request originated.  This is not an issue if the default group is configured to have private transactions.
 
 == Offers ==
 
-By default, offers in a group are visible to other account holders.
+By default, offers in a group are visible to other account holders who are not members of the group.
 
 A group admin can configure the group to make offers hidden from account holders on the system who are not members of the group.  In this case, when such an account holder attempts to view offers of the group, the message equivalent to "You must be a member to view offers" will be displayed.  However, if a group is not configured to have its own currency, the title of an offer may be exposed to account holders on the system who are not members of the group if the offer becomes associated with a currency transaction since the transaction, in this case, will be associated with the default group rather than the group where the offer originated.  This is not an issue if the default group is configured to have private transactions.
 
 == Messages ==
 
-Inbox messages are only visible to senders, recipients and deployers.
+Inbox messages are only accessible by senders, recipients and deployers.
