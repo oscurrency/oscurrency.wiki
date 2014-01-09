@@ -33,13 +33,13 @@ OSCurrency comes with a deployment script to help you get it up and running. It 
 1. Creates an app on Heroku which will run the code
 1. Creates an Amazon S3 bucket for storing files
 1. Adds mail server credentials or sets up a free mailing account with SendGrid
-1. Deploys the OSCommerce code to the Heroku app
+1. Deploys the OSCurrency code to the Heroku app
 1. Performs first-time setup on Heroku
 
 If you like, you can save your credentials in `config/config.yml` so that you don't have to enter them every time.
 
 Open the terminal (command prompt) and navigate to the OSCurrency folder you noted earlier when downloading the code using the GitHub app. Type `rake heroku:install` and hit enter to get things rolling.
 
-If you haven't added them to the config file, you'll be asked for your Heroku API key, and then your Amazon credentials. The Amazon details will be  used to create the bucket for image uploads and also uploaded to Heroku for future use. Your Heroku API key is used to create and configure the app for the first time.
+If you haven't added them to the config file, you'll be asked for your Heroku API key, and then your Amazon credentials. The Amazon details will be  used to create the bucket for image uploads and also uploaded to Heroku for future use. Your Heroku API key (accessible at https://dashboard.heroku.com/account) is used to create and configure the app for the first time.
 
 Optionally, you can also provide SMTP server credentials. If you leave these blank, a free account with SendGrid will be created to handle email for you.
