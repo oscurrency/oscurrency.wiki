@@ -38,14 +38,14 @@ The following has been tested on Ubuntu 11.10:
 
  export PG_PWD=(your password)
 
- rake db:create
-
- rake install
-
  export AMAZON_ACCESS_KEY_ID=(your id for amazon s3)
 
  export AMAZON_SECRET_ACCESS_KEY=(your secret for amazon s3)
 
  export S3_BUCKET_NAME=(amazon s3 bucket to store image uploads)
+
+ rake db:create
+
+ rake install
 
  rails s
