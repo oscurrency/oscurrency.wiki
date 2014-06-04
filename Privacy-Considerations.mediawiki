@@ -64,4 +64,4 @@ A group admin can configure the group to make offers hidden from account holders
 
 == Messages ==
 
-Inbox messages are only accessible by senders, recipients and deployers.
+Inbox messages of account holders are only accessible by senders, recipients, system admins (using the switch user functionality - see issue #73 ) and deployers.
