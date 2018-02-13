@@ -6,4 +6,5 @@
 * provide an [FAQ](https://github.com/oscurrency/oscurrency/wiki/FAQ) for common issues experienced by admins and advanced users
 * Setup Guide
 * Tell you About (link) OSCurrency
+* [Label + Milestone Definitions](https://github.com/oscurrency/oscurrency/wiki/Labels---Milestone-Definitions-(for-better-workflow))
 * ...and most importantly, the [Thank You](https://github.com/oscurrency/oscurrency/wiki/Thank-you) page. 
