@@ -7,4 +7,4 @@
 * Setup Guide
 * Tell you About (link) OSCurrency
 * [Label + Milestone Definitions](https://github.com/oscurrency/oscurrency/wiki/Labels---Milestone-Definitions-(for-better-workflow))
-* ...and most importantly, the [Thank You](https://github.com/oscurrency/oscurrency/wiki/Thank-you) page. 
+* ...and most importantly, the [Thank You](https://github.com/oscurrency/oscurrency/graphs/contributors) page. 
