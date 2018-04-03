@@ -1,1 +1,0 @@
-Please use "Issues":http://github.com/austintimeexchange/oscurrency/issues if you have a GitHub account
