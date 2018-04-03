@@ -1,8 +1,0 @@
-h1. In the Works
-
-h2. Geocoding
-
-* When you're looking at someone' request, you see their distance.
-* When you're looking at bids on your request, you see bidders distance
-* Browse People by distance
-* Find with X miles
